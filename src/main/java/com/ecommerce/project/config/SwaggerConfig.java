@@ -35,9 +35,9 @@ public class SwaggerConfig {
                         .summary("This application is hosted on Aws cloud using elastic beanstalk and RDS")
                         .version("1.0.0")
                         .contact(new Contact()
-                                .name("***")
-                                .email("***")
-                                .url("***")
+                                .name("Rahul S")
+                                .email("Rahul.S@ltimindtree.com")
+                                .url("https://github.com/rahul253101/e-commerce-springboot")
                                 ))
                 .components(components)
                 .addSecurityItem(securityRequirement);
